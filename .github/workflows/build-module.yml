@@ -14,9 +14,9 @@ jobs:
         build_env:
           - tag: "24.10.3"
             pkgarch: aarch64_cortex-a53
-            target: mediatek
-            subtarget: filogic
-            vermagic: "6a9e125268c43e0bae8cecb014c8ab03"
+            target: qualcommax
+            subtarget: ipq807x
+            vermagic: "8af96624c277fe1e57ffca5737140929"
 
     steps:
       - uses: actions/checkout@v4
